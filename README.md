@@ -78,8 +78,9 @@ Dr. Mudassar Raza
 
 Department of Computer Science  
 Namal University, Mianwali
+**Screenshot:**
 
-Screenshot:
+
 <img width="519" height="273" alt="image" src="https://github.com/user-attachments/assets/d6a3082a-de6d-4c6d-99ae-8b41556b5a78" />
 <img width="519" height="273" alt="image" src="https://github.com/user-attachments/assets/f7d455a4-264e-482e-a661-e596ecdc2f55" />
 <img width="519" height="273" alt="image" src="https://github.com/user-attachments/assets/cc8bf3a2-7074-4e61-b4f4-efe3ee447ce9" />
